@@ -98,6 +98,87 @@ footer{background:#030711;color:#d5e2f2;padding:40px 0 20px}.footer-top{display:
   .hero-stats{gap:12px;margin-top:20px}
 }
 
+
+
+/* Cross-device responsive refinements: wide desktops, tablets, phones and short screens. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe,svg{max-width:100%}
+.container{width:min(1160px,calc(100% - clamp(24px,5vw,64px)))}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation}
+.nav{min-width:0}.brand{min-width:0}.navlinks a{white-space:nowrap}
+.car-grid,.service-grid,.review-grid{grid-template-columns:repeat( auto-fit,minmax(min(100%,260px),1fr))}
+.contact-grid,.review-wrap,.split{min-width:0}
+.car-card,.service-card,.review-card,.contact-panel,.review-form{min-width:0}
+.car-info,.latest-copy,.section-head,.promo-inner,.contact-panel{overflow-wrap:anywhere}
+input,select,textarea{max-width:100%;min-width:0}
+.latest-slide img{max-width:none}
+
+@media(max-width:1100px){
+ .nav{gap:14px}.navlinks{gap:14px;font-size:12px}.brand-logo{width:165px}
+ .nav-actions .btn{padding:10px 13px;font-size:11px}
+ .split{gap:34px}.service-card{padding:22px 18px}
+}
+@media(max-width:980px){
+ .nav{height:72px}.menu-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;flex:0 0 auto}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;padding:12px max(22px,calc((100vw - 900px)/2)) 20px;background:#fff;border-top:1px solid var(--line);box-shadow:0 18px 28px #050a1420;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100svh - 72px);overflow-y:auto}
+ .navlinks.show{display:flex}.navlinks a{padding:13px 4px;border-bottom:1px solid #edf1f6;font-size:14px}
+ .nav-actions .btn{display:none}.hero{min-height:clamp(470px,72svh,620px)}
+ .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .car-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gallery-grid{grid-template-rows:200px 170px}
+}
+@media(max-width:700px){
+ .container{width:calc(100% - 32px)}.topbar{font-size:10px;padding:8px 0}.topbar .container{gap:5px}
+ .nav{height:66px}.brand-logo{width:148px;max-width:48vw;max-height:46px}
+ .navlinks{max-height:calc(100svh - 66px)}
+ .hero{min-height:clamp(500px,calc(100svh - 90px),690px)}
+ .hero:before{background:linear-gradient(90deg,rgba(3,7,17,.82),rgba(3,7,17,.42))}
+ .hero .container{padding-top:clamp(28px,6vh,48px);padding-bottom:28px}
+ .hero h1{font-size:clamp(34px,8.5vw,52px);max-width:100%;letter-spacing:-1.5px}
+ .hero p{font-size:clamp(13px,3.4vw,15px);max-width:100%}
+ .hero-stats{gap:16px 22px}.stat strong{font-size:18px}
+ section{padding:54px 0}.section-head{display:block}.section-head h2,.split-copy h2{font-size:clamp(27px,7vw,38px)}
+ .car-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.car-image{height:clamp(135px,32vw,210px)}
+ .car-info{padding:14px}.car-title{font-size:14px}.price{font-size:16px}.specs{gap:8px;font-size:9px}
+ .card-actions{flex-wrap:wrap}.card-actions .btn{min-width:100%;}
+ .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .split{grid-template-columns:1fr;gap:26px}.split-image{order:0}.split-image img{height:clamp(220px,62vw,360px)}
+ .floating-note{left:12px;bottom:12px;max-width:min(220px,75%)}
+ .review-wrap{grid-template-columns:1fr;gap:18px}.review-form{padding:20px}
+ .gallery{padding:52px 0}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 145px 145px;gap:9px}
+ .latest-section{padding:42px 0}.latest-heading{display:block}.latest-controls{margin-top:14px}
+ .latest-slide{height:clamp(430px,78svh,560px)}.latest-copy{left:18px;right:16px;bottom:20px}
+ .latest-copy h3{font-size:clamp(27px,7.5vw,38px)}.latest-copy p{max-width:100%}
+ .contact-grid{grid-template-columns:1fr}.contact-panel{padding:22px}
+ .promo{padding:42px 0}.promo-inner{display:block}.promo-inner .btn{margin-top:18px}
+}
+@media(max-width:480px){
+ .container{width:calc(100% - 26px)}.hero{min-height:560px}
+ .hero-ctas{display:grid;grid-template-columns:1fr;max-width:340px}.hero-ctas .btn{width:100%}
+ .hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+ .trust-grid{gap:12px}.trust-item{align-items:flex-start}.trust-item small{line-height:1.4}
+ .car-grid{grid-template-columns:1fr}.car-image{height:220px}.card-actions .btn{min-width:0}
+ .service-grid{grid-template-columns:1fr 1fr;gap:9px}.service-card{padding:16px 13px}
+ .gallery-grid{grid-template-rows:175px 130px 130px}.gallery-caption{left:12px;bottom:12px;font-size:11px}
+ .latest-slide{height:490px}.latest-copy h3{font-size:30px}.latest-meta{align-items:flex-start;flex-direction:column;gap:7px}
+ .latest-bottom{margin-top:12px}.review-wall-head{display:block}
+ .btn{min-height:44px}
+}
+@media(max-width:360px){
+ .brand-logo{width:126px}.menu-btn{width:40px;height:40px}
+ .hero h1{font-size:33px}.hero-stats{gap:12px}.stat strong{font-size:16px}
+ .service-grid{grid-template-columns:1fr}.latest-slide{height:510px}
+ .latest-copy h3{font-size:27px}.latest-specs{line-height:1.5}
+}
+@media(orientation:landscape) and (max-height:520px){
+ .hero{min-height:440px}.hero .container{padding-top:22px;padding-bottom:22px}
+ .hero h1{font-size:clamp(32px,5vw,48px);margin:10px 0}.hero-stats{margin-top:16px}
+ .latest-slide{height:420px}
+}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-image img{will-change:auto}}
+
 </style>
 </head>
 <body>
@@ -105,7 +186,7 @@ footer{background:#030711;color:#d5e2f2;padding:40px 0 20px}.footer-top{display:
 <div class="topbar"><div class="container"><span>📍 Katampe Expressway, opposite Chinese CGC, Abuja</span><span>Call / WhatsApp: +234 816 897 0812</span></div></div>
 <header><div class="container nav">
   <a class="brand" href="#home" aria-label="Shazal Autos home"><img src="assets/logo/shazal_logo.png" alt="Shazal Autos logo" class="brand-logo"></a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button>
   <nav class="navlinks" id="navLinks"><a href="#home">Home</a><a href="#latest">Latest Arrivals</a><a href="#cars">Cars for Sale</a><a href="#services">Our Services</a><a href="#about">About Us</a><a href="#reviews">Leave a Review</a><a href="#contact">Contact</a></nav>
   <div class="nav-actions"><a class="btn btn-primary" href="https://wa.me/2348168970812?text=Hello%20Shazal%20Autos%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank">WhatsApp Us ↗</a></div>
 </div></header>
@@ -231,8 +312,12 @@ document.getElementById("carSearch").addEventListener("input",renderCars);
 document.getElementById("searchBtn").addEventListener("click",renderCars);
 document.getElementById("modalClose").addEventListener("click",()=>document.getElementById("carModal").classList.remove("open"));
 document.getElementById("carModal").addEventListener("click",e=>{if(e.target.id==="carModal")e.currentTarget.classList.remove("open")});
-document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("show"));
-document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("show")));
+const menuButton=document.getElementById("menuBtn");
+const navigation=document.getElementById("navLinks");
+function closeNavigation(){navigation.classList.remove("show");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open navigation menu");menuButton.textContent="☰";}
+menuButton.addEventListener("click",()=>{const isOpen=navigation.classList.toggle("show");menuButton.setAttribute("aria-expanded",String(isOpen));menuButton.setAttribute("aria-label",isOpen?"Close navigation menu":"Open navigation menu");menuButton.textContent=isOpen?"×":"☰";});
+document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",closeNavigation));
+window.addEventListener("resize",()=>{if(window.innerWidth>980)closeNavigation();},{passive:true});
 document.getElementById("year").textContent=new Date().getFullYear();
 const reviewStorageKey="shazalAutosCustomerReviews";
 function readReviews(){try{return JSON.parse(localStorage.getItem(reviewStorageKey)||"[]")}catch(_){return []}}
