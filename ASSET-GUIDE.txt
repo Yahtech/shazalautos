@@ -1,0 +1,19 @@
+SHAZAL AUTOS — EDITABLE WEBSITE ASSETS
+
+FOLDER MAP
+- index.html: edit website text, slide vehicle names, descriptions, prices and specifications.
+- assets/images/: five separate SVG vehicle image files used by Latest Motor Arrivals.
+- assets/logo/shazal-autos-logo.svg: standalone editable vector logo used in header and footer.
+
+EDITING
+SVG files are editable in CorelDRAW, Adobe Illustrator, Inkscape and most vector editors.
+To use real vehicle photos, save each photo in assets/images/ (for example 01-toyota-land-cruiser.jpg), then change that vehicle's image path in the latestVehicles list in index.html. Keep the filenames and paths in sync.
+
+IMPORTANT
+The five included car illustrations are editable placeholders, not photos of confirmed Shazal Autos stock. Replace them with your actual vehicle photos and update sample prices/details before publishing.
+
+RESPONSIVE
+The slider and logo scale for desktop, tablet and mobile. The slider supports touch swipe, arrow controls, dots and automatic advance.
+
+RUN
+Extract the ZIP and open index.html in a browser. Keep the assets folder beside index.html.
